@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loftfur</title>
+
+    <link rel="stylesheet" href="node_modules/swiper/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="src/output.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <nav class="mt-5 border-b-2 border-[#000000] max-[1830px]:mx-10">
+                <div
+                    class="flex justify-between items-center mb-5 max-[555px]:flex-wrap max-[555px]:justify-center max-[555px]:gap-5">
+                    <img src="img/logo.svg" alt="" class="max-[374px]:ml-11">
+
+                    <ul class="flex gap-3 max-[885px]:hidden">
+                        <li><a href="#" class="inter">About</a></li>
+                        <li><a href="#" class="inter">Catalog</a></li>
+                    </ul>
+
+                    <button
+                        class="bg-[#000000] w-32.5 h-10 max-[885px]:hidden rounded-lg text-white inter text-[16px] hover:border-2 hover:border-[#000000] transition duration-300 ease-in-out hover:bg-transparent hover:text-emerald-500">CONTACT
+                        ↗</button>
+
+                    <button id="burger" class="hidden max-[885px]:flex text-2xl relative z-60">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <div id="overlay"
+            class="fixed inset-0 bg-black/40 backdrop-blur-sm opacity-0 invisible transition duration-300 ease-in-out">
+        </div>
+
+        <aside id="sidebar"
+            class="fixed hidden max-[885px]:block top-0 right-0 h-screen w-1/2 max-[885px]:bg-gray-700 translate-x-full transition duration-300 ease-out z-50">
+            <ul class="flex gap-3 justify-center items-center h-screen flex-col text-white font-semibold">
+                <li><a href="#" class="inter">About</a></li>
+                <li><a href="#" class="inter">Catalog</a></li>
+            </ul>
+        </aside>
+
+        <main>
+
+            <section class="mt-5 border-b-2 border-[#000000] max-[1830px]:mx-10 relative -z-1">
+                <div
+                    class="flex justify-between items-center mb-5 max-[555px]:flex-wrap max-[555px]:justify-center max-[555px]:gap-5">
+                    <h1 class="text-[#000000] text-[32px] inter">NEW</h1>
+
+                    <button
+                        class="bg-[#000000] w-32.5 h-10 rounded-lg text-white inter text-[16px] hover:border-2 hover:border-[#000000] transition duration-300 ease-in-out hover:bg-transparent uppercase hover:text-emerald-500">browse
+                        ↗</button>
+                </div>
+
+                <div class="swiper mySwiper relative -z-10">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-1.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-2.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-3.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-4.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-1.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-2.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-3.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/chair-4.svg" alt="">
+
+                            <h3 class="inter text-[16px] #000000">Name of the item</h3>
+
+                            <p class="inter text-[16px] #000000 mt-3">$500</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section class="my-30 max-[1840px]:mx-10">
+                <div
+                    class="flex justify-between items-center max-[1270px]:flex-col max-[1270px]:gap-5 max-[1270px]:text-center">
+                    <img src="img/room.svg" alt="">
+
+                    <div>
+                        <p class="w-132 text-[#000000] inter text-[16px] mb-15 max-[580px]:w-full">
+                            A great business, in our opinion, is built around excellent people. Our qualified designers
+                            are committed to realizing your particular vision and are here to help you make the most of
+                            your space. able to handle any situation and level of your project.
+                        </p>
+
+                        <div class="border-b-2 border-[#000000] flex justify-between items-center pb-5">
+                            <h4 class="text-[16px] text-[#000000] inter uppercase">about ↗</h4>
+
+                            <h4 class="text-[16px] text-[#000000] inter uppercase">manufacturing ↗</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="my-20 max-[1840px]:mx-10">
+                <div class="border-b-2 border-[#000000]">
+                    <h1 class="text-[32px] text-[#000000] uppercase inter pb-3">shop</h1>
+                </div>
+
+                <div class="flex flex-wrap gap-5 mt-10 justify-center items-center">
+                    <img src="img/lights.svg" alt="">
+                    <img src="img/sofas.svg" alt="">
+                    <img src="img/kitchen.svg" alt="">
+                    <img src="img/tables.svg" alt="">
+                </div>
+            </section>
+
+            <section class="my-20 mx-20 max-[1469px]:mx-5">
+                <div class="border-b-2 border-[#000000]">
+                    <h1 class="text-[32px] text-[#000000] uppercase inter pb-3">Testimonials</h1>
+                </div>
+
+                <div class="my-15 grid grid-cols-2 place-items-center gap-5 max-[1340px]:grid-cols-1">
+                    <div
+                        class="w-163 max-[685px]:w-full h-64 max-[685px]:h-full max-[685px]:text-center border border-[#000000] rounded-lg py-13 px-8">
+                        <div class="flex items-center gap-5">
+                            <img src="img/john.svg" alt="">
+
+                            <div>
+
+                                <h1 class="text-[#000000] uppercase font-bold inter text-[16px]">John doe</h1>
+
+                                <p class="text-[#000000] inter text-[16px]">Lorem ipsum</p>
+                            </div>
+                        </div>
+
+
+                        <p class="inter text-[16px] text-[#000000] w-147 mt-5 max-[685px]:w-full">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
+                            elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                            commodo diam libero vitae erat.
+                        </p>
+                    </div>
+
+                    <div
+                        class="w-163 max-[685px]:w-full h-64 max-[685px]:h-full max-[685px]:text-center border border-[#000000] rounded-lg py-13 px-8">
+                        <div class="flex items-center gap-5">
+                            <img src="img/john.svg" alt="">
+
+                            <div>
+
+                                <h1 class="text-[#000000] uppercase font-bold inter text-[16px]">John doe</h1>
+
+                                <p class="text-[#000000] inter text-[16px]">Lorem ipsum</p>
+                            </div>
+                        </div>
+
+
+                        <p class="inter text-[16px] text-[#000000] w-147 mt-5 max-[685px]:w-full">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
+                            elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                            commodo diam libero vitae erat.
+                        </p>
+                    </div>
+
+                    <div
+                        class="w-163 max-[685px]:w-full h-64 max-[685px]:h-full max-[685px]:text-center border border-[#000000] rounded-lg py-13 px-8">
+                        <div class="flex items-center gap-5">
+                            <img src="img/john.svg" alt="">
+
+                            <div>
+
+                                <h1 class="text-[#000000] uppercase font-bold inter text-[16px]">John doe</h1>
+
+                                <p class="text-[#000000] inter text-[16px]">Lorem ipsum</p>
+                            </div>
+                        </div>
+
+
+                        <p class="inter text-[16px] text-[#000000] w-147 mt-5 max-[685px]:w-full">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
+                            elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                            commodo diam libero vitae erat.
+                        </p>
+                    </div>
+
+                    <div
+                        class="w-163 max-[685px]:w-full h-64 max-[685px]:h-full max-[685px]:text-center border border-[#000000] rounded-lg py-13 px-8">
+                        <div class="flex items-center gap-5">
+                            <img src="img/john.svg" alt="">
+
+                            <div>
+
+                                <h1 class="text-[#000000] uppercase font-bold inter text-[16px]">John doe</h1>
+
+                                <p class="text-[#000000] inter text-[16px]">Lorem ipsum</p>
+                            </div>
+                        </div>
+
+
+                        <p class="inter text-[16px] text-[#000000] w-147 mt-5 max-[685px]:w-full">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
+                            elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                            commodo diam libero vitae erat.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mx-20 my-15">
+                <img src="img/room-img.svg" alt="">
+                <div
+                    class="my-15 flex justify-between max-[1120px]:flex-col max-[1120px]:text-center max-[1120px]:gap-5 max-[1120px]:justify-center max-[1120px]:items-center">
+                    <h1 class="uppercase text-[#000000] text-[32px] inter">Homestead furniture</h1>
+
+                    <p class="w-132 max-[550px]:w-full">
+                        An enthusiasm for creative living solutions develops into a bigger mission for ourselves and the
+                        rest of the planet. Discover new concepts, creative design inspiration, and forward-thinking
+                        ideas for contemporary, multipurpose living by browsing our archive.
+                    </p>
+                </div>
+            </section>
+
+            <section class="my-20 mx-20">
+                <div class="flex flex-col gap-10">
+                    <div class="border-b boder-[#0000000] ">
+                        <h1 class="uppercase pb-5 text-[32px] inter text-[#000000] ">FAQ</h1>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+
+                    <div
+                        class="border-b boder-[#0000000] flex justify-between items-center max-[496px]:flex-col max-[496px]:text-center max-[496px]:pb-5">
+                        <h1 class="pb-5 inter text-[#000000] text-[18px]">How long does it take to manufacture
+                            and deliver my products?
+                        </h1>
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="mx-20 my-20">
+                <div
+                    class=" border-b border-[#000000] flex justify-between items-center mb-5 max-[555px]:flex-wrap max-[555px]:justify-center max-[555px]:gap-5">
+                    <h1 class="text-[#000000] text-[32px] inter pb-5">BLOG</h1>
+
+                    <p class="text-[32px] inter pb-5">READ ↗</p>
+                </div>
+
+                <div
+                    class="flex justify-between items-center my-20 max-[1360px]:flex-col max-[1360px]:gap-10 max-[1360px]:text-center">
+                    <img src="img/livingroom.svg" alt="">
+
+                    <div class="border-b border-[#000000]">
+                        <h1 class="font-bold text-[#000000] inter text-[16px] uppercase">The Ultimate Sofa Buying Guide
+                        </h1>
+
+                        <p class="text-[#000000] inter text-[16px] w-132 max-[605px]:w-full
+                        max-[460px]:text-[12px] mt-5">
+                            The versatility of our living space is more crucial than ever. But buying a sofa might be a
+                            difficult undertaking. Your needs and the size of your living area will determine
+                            everything. However, don't worry; we are here to help you.
+                        </p>
+
+                        <h4 class="uppercase text-[#000000] inter text-[16px] text-end mt-10 pb-5">about ↗</h4>
+                    </div>
+                </div>
+
+                <div
+                    class="flex justify-between items-center my-20 max-[1360px]:flex-col max-[1360px]:gap-10 max-[1360px]:text-center">
+                    <img src="img/bedroom.svg" alt="">
+
+                    <div class="border-b border-[#000000]">
+                        <h1 class="font-bold text-[#000000] inter text-[16px] uppercase">A bedroom must have something
+                            like this </h1>
+
+                        <p class="text-[#000000] inter text-[16px] w-132 max-[605px]:w-full
+                        max-[460px]:text-[12px] mt-5">
+                            The versatility of our living space is more crucial than ever. But buying a sofa might be a
+                            difficult undertaking. Your needs and the size of your living area will determine
+                            everything. However, don't worry; we are here to help you.
+                        </p>
+
+                        <h4 class="uppercase text-[#000000] inter text-[16px] text-end mt-10 pb-5">about ↗</h4>
+                    </div>
+                </div>
+
+                <div
+                    class="flex justify-between items-center my-20 max-[1360px]:flex-col max-[1360px]:gap-10 max-[1360px]:text-center">
+                    <img src="img/room2.svg" alt="">
+
+                    <div class="border-b border-[#000000]">
+                        <h1 class="font-bold text-[#000000] inter text-[16px] uppercase">Why is a TV console a must in
+                            every house?
+                        </h1>
+
+                        <p class="text-[#000000] inter text-[16px] w-132 max-[605px]:w-full
+                        max-[460px]:text-[12px] mt-5">
+                            The versatility of our living space is more crucial than ever. But buying a sofa might be a
+                            difficult undertaking. Your needs and the size of your living area will determine
+                            everything. However, don't worry; we are here to help you.
+                        </p>
+
+                        <h4 class="uppercase text-[#000000] inter text-[16px] text-end mt-10 pb-5">about ↗</h4>
+                    </div>
+                </div>
+            </section>
+
+            <section class="my-20 mx-20">
+                <div
+                    class=" border-b border-[#000000] flex justify-between items-center mb-5 max-[555px]:flex-wrap max-[555px]:justify-center max-[555px]:gap-5">
+                    <h1 class="text-[#000000] text-[25px] inter pb-5">FOLLOW US</h1>
+                </div>
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (1).svg" alt="">
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (3).svg" alt="">
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (2).svg" alt="">
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (3).svg" alt="">
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (2).svg" alt="">
+                        </div>
+
+                        <div class="swiper-slide place-items-center py-5">
+                            <img src="img/Rectangle (3).svg.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+
+    <footer class="bg-[#000000]">
+        <div
+            class="p-16 flex justify-between max-[980px]:flex-col max-[980px]:gap-10 max-[980px]:justify-center max-[980px]:items-center max-[980px]:text-center">
+            <div>
+                <img src="img/Loft fur.svg" alt="">
+
+                <h3 class="text-white text-[16px] inter mt-5 mb-10">LOFT FURNITURE</h3>
+
+                <p class="text-white inter text-[16px] uppercase font-bold">FOLLOW US</p>
+
+                <p class="text-white inter text-[16px] uppercase my-5">INSTAGRAM ↗</p>
+
+                <p class="text-white inter text-[16px] uppercase">PINTEREST ↗</p>
+            </div>
+
+            <div class="flex gap-10 max-[769px]:flex-col">
+                <div>
+                    <h1 class="text-white inter text-[16px] uppercase font-bold">FOR COSTUMERS</h1>
+
+                    <ul class="flex flex-col gap-5 mt-5">
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">CATALOG</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">PAY</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">DELIVERY</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">RETURN</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">FAQ</a></li>
+                    </ul>
+                </div>
+
+
+                <div>
+                    <h1 class="text-white inter text-[16px] uppercase font-bold">COMPANY</h1>
+
+                    <ul class="flex flex-col gap-5 mt-5">
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">ABOUT</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">TESTIMONIALS</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">CONTACT</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h1 class="text-white inter text-[16px] uppercase font-bold">ASK a QUESTION</h1>
+
+                    <ul class="flex flex-col gap-5 mt-5">
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">CALL ↗</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">TELEGRAM ↗</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">INFO@LOFT.SITE</a></li>
+                        <li><a href="#" class="text-white inter text-[16px] uppercase">+0 999 777 11 00</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="node_modules/swiper/swiper-bundle.min.js"></script>
+    <script src="js/mySwiper.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

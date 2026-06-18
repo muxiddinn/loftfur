@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch */
+
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter_18pt-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter_18pt-Regular.ttf');
+    font-weight: 400;
+}
+
+.inter{
+    font-family: 'inter';
+}
+
+.container{
+    max-width: 1800px;
+    margin-left: auto;
+    margin-right: auto;
+}
